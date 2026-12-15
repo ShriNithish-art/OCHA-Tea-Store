@@ -1,0 +1,199 @@
+[
+  {
+    "id": "india",
+    "country": "India",
+    "slug": "india",
+    "introduction": "Stretching from the misty Himalayan foothills to tropical southern ranges, India produces some of the world's most expressive single-origin teas and aromatic spice blends.",
+    "teaCulture": "Tea in India spans two vivid worlds: unhurried afternoon pots of delicate Darjeeling and Kangra leaf, and bustling roadside kulhad glasses of simmered milk masala chai spiced with crushed ginger and green cardamom.",
+    "history": "While indigenous Camellia sinensis var. assamica grew wild in Assam for centuries, commercial cultivation expanded in the nineteenth century across Assam, Darjeeling, and the Nilgiris, shaping global black tea craftsmanship.",
+    "famousRegions": [
+      "Darjeeling",
+      "Upper Assam",
+      "Nilgiris",
+      "Kangra Valley",
+      "Kashmir"
+    ],
+    "popularTeaTypes": [
+      "Black Tea",
+      "Masala & Spiced Tea",
+      "Green Tea",
+      "Herbal Infusions"
+    ],
+    "categoryIds": [
+      "black-tea",
+      "masala-spiced-tea",
+      "green-tea",
+      "herbal-infusions"
+    ],
+    "image": "/images/origins/india.jpg"
+  },
+  {
+    "id": "china",
+    "country": "China",
+    "slug": "china",
+    "introduction": "As the botanical birthplace of Camellia sinensis, China holds unmatched depth across every major tea category, from spring dragon well greens to aged Yunnan pu-erh cakes.",
+    "teaCulture": "Rooted in gongfu cha brewing, Chinese tea culture celebrates water temperature, vessel clay, and multiple short infusions that reveal evolving aroma across every steep.",
+    "history": "Documented for over two millennia from medicinal leaf cakes in Sichuan to imperial tribute teas in Zhejiang and Fujian, Chinese artisans pioneered steaming, pan-firing, oolong oxidation, and microbial fermentation.",
+    "famousRegions": [
+      "Hangzhou (Zhejiang)",
+      "Fuding & Wuyishan (Fujian)",
+      "Qimen (Anhui)",
+      "Xishuangbanna (Yunnan)",
+      "Mengshan (Sichuan)"
+    ],
+    "popularTeaTypes": [
+      "Green Tea",
+      "White Tea",
+      "Oolong Tea",
+      "Black Tea",
+      "Yellow & Dark Tea"
+    ],
+    "categoryIds": [
+      "green-tea",
+      "white-tea",
+      "oolong-tea",
+      "black-tea",
+      "yellow-dark-tea"
+    ],
+    "image": "/images/origins/china.jpg"
+  },
+  {
+    "id": "japan",
+    "country": "Japan",
+    "slug": "japan",
+    "introduction": "Japan's tea gardens are celebrated for precision steaming, shade-grown cultivation, and jewel-toned green teas prized for savory umami and marine sweetness.",
+    "teaCulture": "From formal chado matcha whisking in Kyoto tearooms to everyday kyusu pots of sencha and roasted buckwheat sobacha, tea marks daily rhythm and seasonal hospitality.",
+    "history": "Tea seeds arrived from China via Buddhist monks in the eighth and ninth centuries, later flourishing in Uji and Shizuoka where steamed leaf processing and shaded tencha fields defined modern Japanese tea.",
+    "famousRegions": [
+      "Uji (Kyoto)",
+      "Shizuoka",
+      "Kagoshima",
+      "Yame (Fukuoka)"
+    ],
+    "popularTeaTypes": [
+      "Green Tea",
+      "Herbal Infusions"
+    ],
+    "categoryIds": [
+      "green-tea",
+      "herbal-infusions"
+    ],
+    "image": "/images/origins/japan.jpg"
+  },
+  {
+    "id": "sri-lanka",
+    "country": "Sri Lanka",
+    "slug": "sri-lanka",
+    "introduction": "Known worldwide as Ceylon, Sri Lanka crafts luminous, brisk black teas and spiced island infusions shaped by monsoon winds and dramatic elevation shifts.",
+    "teaCulture": "Highland estates pour bright amber cups neat or with a slice of lime, while spiced black teas infused with true Ceylon cinnamon and fresh ginger anchor welcoming island gatherings.",
+    "history": "After coffee blight swept the central highlands in the 1860s, planter James Taylor established the island's first commercial tea estate in Kandy in 1867, launching Ceylon tea's enduring global reputation.",
+    "famousRegions": [
+      "Nuwara Eliya",
+      "Kandy",
+      "Dimbula",
+      "Uva",
+      "Sabaragamuwa"
+    ],
+    "popularTeaTypes": [
+      "Black Tea",
+      "Masala & Spiced Tea",
+      "Fruit Blends"
+    ],
+    "categoryIds": [
+      "black-tea",
+      "masala-spiced-tea",
+      "fruit-blends"
+    ],
+    "image": "/images/origins/sri-lanka.jpg"
+  },
+  {
+    "id": "taiwan",
+    "country": "Taiwan",
+    "slug": "taiwan",
+    "introduction": "Mist-shrouded mountain peaks and volcanic soils make Taiwan a sanctuary for nuanced, floral, and roasted oolong teas.",
+    "teaCulture": "Taiwanese tea appreciation centers on aromatic fragrance cups, ball-rolled leaves that unfurl dramatically in clay teapots, and lively tea houses perched above mountain valleys.",
+    "history": "Introduced from Fujian in the nineteenth century, Taiwanese tea growers developed signature cultivars such as Jin Xuan and elevated high-mountain oolong craftsmanship from Nantou to Alishan.",
+    "famousRegions": [
+      "Alishan (Chiayi)",
+      "Dong Ding (Nantou)",
+      "Lishan",
+      "Pinglin"
+    ],
+    "popularTeaTypes": [
+      "Oolong Tea"
+    ],
+    "categoryIds": [
+      "oolong-tea"
+    ],
+    "image": "/images/origins/taiwan.jpg"
+  },
+  {
+    "id": "nepal",
+    "country": "Nepal",
+    "slug": "nepal",
+    "introduction": "Cultivated along steep eastern Himalayan ridges bordering Darjeeling, Nepal's smallholder gardens produce bright, honeyed green and white orthodox teas.",
+    "teaCulture": "Tea in Nepal spans both spiced Himalayan chiya brewed in mountain villages and fragrant loose-leaf infusions shared slowly in Kathmandu and Ilam.",
+    "history": "Tea planting began in Ilam in 1863, and over recent decades independent smallholder cooperatives transformed eastern Nepal into a respected origin for hand-plucked orthodox teas.",
+    "famousRegions": [
+      "Ilam",
+      "Dhankuta",
+      "Panchthar",
+      "Jhapa"
+    ],
+    "popularTeaTypes": [
+      "Green Tea",
+      "White Tea"
+    ],
+    "categoryIds": [
+      "green-tea",
+      "white-tea"
+    ],
+    "image": "/images/origins/nepal.jpg"
+  },
+  {
+    "id": "kenya",
+    "country": "Kenya",
+    "slug": "kenya",
+    "introduction": "Grown along equatorial highlands rich in volcanic red soil, Kenyan teas are renowned for vivid copper liquors, brisk body, and vibrant spiced chai.",
+    "teaCulture": "Across Kenya, milky spiced chai brewed with black tea, cardamom, and ginger is a cornerstone of hospitality from Nairobi homes to Mombasa's Swahili coast.",
+    "history": "First planted near Limuru in 1903, Kenyan tea expanded rapidly across the Rift Valley highlands, blending smallholder stewardship with innovative purple-leaf and orthodox black tea cultivars.",
+    "famousRegions": [
+      "Kericho",
+      "Nandi Hills",
+      "Nyeri",
+      "Kisii"
+    ],
+    "popularTeaTypes": [
+      "Black Tea",
+      "Masala & Spiced Tea"
+    ],
+    "categoryIds": [
+      "black-tea",
+      "masala-spiced-tea"
+    ],
+    "image": "/images/origins/kenya.jpg"
+  },
+  {
+    "id": "south-africa",
+    "country": "South Africa",
+    "slug": "south-africa",
+    "introduction": "South Africa is home to indigenous fynbos botanicals—most famously rooibos and honeybush—yielding naturally sweet, caffeine-free infusions found nowhere else on Earth.",
+    "teaCulture": "Enjoyed from dawn until night by children and elders alike, rooibos and honeybush are sipped black, with milk and honey, or chilled with citrus and berries.",
+    "history": "Wild-harvested for generations by Khoi and San communities in the Cederberg and Kouga mountains, rooibos and honeybush entered wider botanical cultivation in the early twentieth century.",
+    "famousRegions": [
+      "Cederberg Mountains",
+      "Clanwilliam",
+      "Kouga Mountains (Eastern Cape)",
+      "Western Cape"
+    ],
+    "popularTeaTypes": [
+      "Herbal Infusions",
+      "Fruit Blends"
+    ],
+    "categoryIds": [
+      "herbal-infusions",
+      "fruit-blends"
+    ],
+    "image": "/images/origins/south-africa.jpg"
+  }
+]

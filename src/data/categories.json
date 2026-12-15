@@ -1,0 +1,66 @@
+[
+  {
+    "id": "green-tea",
+    "name": "Green Tea",
+    "slug": "green-tea",
+    "classification": "True Tea (Camellia sinensis)",
+    "shortDescription": "Minimally oxidized tea leaves steamed or pan-fired to preserve fresh vegetal brightness, umami depth, and crisp floral aromatics.",
+    "image": "/images/categories/green-tea.jpg"
+  },
+  {
+    "id": "black-tea",
+    "name": "Black Tea",
+    "slug": "black-tea",
+    "classification": "True Tea (Camellia sinensis)",
+    "shortDescription": "Fully oxidized single-estate leaves offering rich malt, brisk citrus, muscatel fruit, and warm cocoa complexity.",
+    "image": "/images/categories/black-tea.jpg"
+  },
+  {
+    "id": "white-tea",
+    "name": "White Tea",
+    "slug": "white-tea",
+    "classification": "True Tea (Camellia sinensis)",
+    "shortDescription": "Delicately withered and air-dried spring buds and young leaves prized for honeyed sweetness and silken clarity.",
+    "image": "/images/categories/white-tea.jpg"
+  },
+  {
+    "id": "oolong-tea",
+    "name": "Oolong Tea",
+    "slug": "oolong-tea",
+    "classification": "True Tea (Camellia sinensis)",
+    "shortDescription": "Artisanal semi-oxidized teas ranging from creamy, orchid-scented high-mountain cultivars to mineral-rich charcoal-roasted leaves.",
+    "image": "/images/categories/oolong-tea.jpg"
+  },
+  {
+    "id": "herbal-infusions",
+    "name": "Herbal Infusions",
+    "slug": "herbal-infusions",
+    "classification": "Herbal Tisane (Caffeine-Free)",
+    "shortDescription": "Naturally caffeine-free botanical infusions crafted from whole blossoms, roots, grains, and South African bush leaves rather than Camellia sinensis.",
+    "image": "/images/categories/herbal-infusions.jpg"
+  },
+  {
+    "id": "masala-spiced-tea",
+    "name": "Masala & Spiced Tea",
+    "slug": "masala-spiced-tea",
+    "classification": "Spiced Tea Blend (Camellia sinensis)",
+    "shortDescription": "Robust black and green tea bases layered with freshly cracked cardamom, ginger, cinnamon, saffron, and warming coastal spices.",
+    "image": "/images/categories/masala-spiced-tea.jpg"
+  },
+  {
+    "id": "yellow-dark-tea",
+    "name": "Yellow & Dark Tea",
+    "slug": "yellow-dark-tea",
+    "classification": "True Tea (Camellia sinensis)",
+    "shortDescription": "Rare heritage styles including gently sealed yellow buds and post-fermented dark teas aged for earthy, velvety smoothness.",
+    "image": "/images/categories/yellow-dark-tea.jpg"
+  },
+  {
+    "id": "fruit-blends",
+    "name": "Fruit Blends",
+    "slug": "fruit-blends",
+    "classification": "Fruit Tisane (Caffeine-Free)",
+    "shortDescription": "Vibrant, caffeine-free infusions of sun-dried orchard fruits, hibiscus petals, and citrus peel brewed crisp hot or over ice.",
+    "image": "/images/categories/fruit-blends.jpg"
+  }
+]

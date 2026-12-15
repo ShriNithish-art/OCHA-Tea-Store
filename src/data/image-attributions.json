@@ -1,0 +1,784 @@
+[
+  {
+    "filename": "green-tea.jpg",
+    "localPath": "/images/categories/green-tea.jpg",
+    "type": "category",
+    "associatedId": "green-tea",
+    "associatedName": "Green Tea",
+    "sourceProvider": "Openverse (flickr)",
+    "sourcePageUrl": "https://www.flickr.com/photos/147592390@N06/46754320005",
+    "creator": "John Beans",
+    "licenseName": "BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "dimensions": {
+      "width": 1024,
+      "height": 683
+    },
+    "fileSizeBytes": 124981
+  },
+  {
+    "filename": "black-tea.jpg",
+    "localPath": "/images/categories/black-tea.jpg",
+    "type": "category",
+    "associatedId": "black-tea",
+    "associatedName": "Black Tea",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Ceylon_black_tea_leaves.jpg",
+    "creator": "Patrick Kolencherry",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions": {
+      "width": 3872,
+      "height": 2592
+    },
+    "fileSizeBytes": 103159
+  },
+  {
+    "filename": "white-tea.jpg",
+    "localPath": "/images/categories/white-tea.jpg",
+    "type": "category",
+    "associatedId": "white-tea",
+    "associatedName": "White Tea",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Meepitiya-White_tea-Silver_Tips.jpg",
+    "creator": "WJ Houtman",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions": {
+      "width": 2622,
+      "height": 1053
+    },
+    "fileSizeBytes": 91463
+  },
+  {
+    "filename": "oolong-tea.jpg",
+    "localPath": "/images/categories/oolong-tea.jpg",
+    "type": "category",
+    "associatedId": "oolong-tea",
+    "associatedName": "Oolong Tea",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Oolong_tea_leaf.jpg",
+    "creator": "Suguri F （すぐり）",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "dimensions": {
+      "width": 832,
+      "height": 624
+    },
+    "fileSizeBytes": 90662
+  },
+  {
+    "filename": "herbal-infusions.jpg",
+    "localPath": "/images/categories/herbal-infusions.jpg",
+    "type": "category",
+    "associatedId": "herbal-infusions",
+    "associatedName": "Herbal Infusions",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Rooibos_tea_in_a_glass_with_dry_rooibos.jpg",
+    "creator": "Żółwiciel",
+    "licenseName": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "dimensions": {
+      "width": 2612,
+      "height": 2429
+    },
+    "fileSizeBytes": 243985
+  },
+  {
+    "filename": "masala-spiced-tea.jpg",
+    "localPath": "/images/categories/masala-spiced-tea.jpg",
+    "type": "category",
+    "associatedId": "masala-spiced-tea",
+    "associatedName": "Masala & Spiced Tea",
+    "sourceProvider": "Openverse (flickr)",
+    "sourcePageUrl": "https://www.flickr.com/photos/10559879@N00/4906822909",
+    "creator": "avlxyz",
+    "licenseName": "BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "dimensions": {
+      "width": 1024,
+      "height": 686
+    },
+    "fileSizeBytes": 113342
+  },
+  {
+    "filename": "yellow-dark-tea.jpg",
+    "localPath": "/images/categories/yellow-dark-tea.jpg",
+    "type": "category",
+    "associatedId": "yellow-dark-tea",
+    "associatedName": "Yellow & Dark Tea",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:1970GuangYunPuerh.jpg",
+    "creator": "Sjschen",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions": {
+      "width": 2592,
+      "height": 1944
+    },
+    "fileSizeBytes": 248421
+  },
+  {
+    "filename": "fruit-blends.jpg",
+    "localPath": "/images/categories/fruit-blends.jpg",
+    "type": "category",
+    "associatedId": "fruit-blends",
+    "associatedName": "Fruit Blends",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Fruit_Paradise_fruit_tisane.jpg",
+    "creator": "Selena N. B. H. from Fayetteville, USA",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "dimensions": {
+      "width": 3072,
+      "height": 2304
+    },
+    "fileSizeBytes": 393644
+  },
+  {
+    "filename": "india.jpg",
+    "localPath": "/images/origins/india.jpg",
+    "type": "origin",
+    "associatedId": "india",
+    "associatedName": "India",
+    "sourceProvider": "Openverse (flickr)",
+    "sourcePageUrl": "https://www.flickr.com/photos/77742560@N06/7168707657",
+    "creator": "shankar s.",
+    "licenseName": "BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "dimensions": {
+      "width": 1024,
+      "height": 768
+    },
+    "fileSizeBytes": 281594
+  },
+  {
+    "filename": "china.jpg",
+    "localPath": "/images/origins/china.jpg",
+    "type": "origin",
+    "associatedId": "china",
+    "associatedName": "China",
+    "sourceProvider": "Openverse (flickr)",
+    "sourcePageUrl": "https://www.flickr.com/photos/50276595@N03/9430092631",
+    "creator": "Kenneth Moore Photography",
+    "licenseName": "BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "dimensions": {
+      "width": 1024,
+      "height": 683
+    },
+    "fileSizeBytes": 279792
+  },
+  {
+    "filename": "japan.jpg",
+    "localPath": "/images/origins/japan.jpg",
+    "type": "origin",
+    "associatedId": "japan",
+    "associatedName": "Japan",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Tea_Minami-yamashiro,_Kyoto_01.jpg",
+    "creator": "vera46",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "dimensions": {
+      "width": 2048,
+      "height": 1536
+    },
+    "fileSizeBytes": 514994
+  },
+  {
+    "filename": "sri-lanka.jpg",
+    "localPath": "/images/origins/sri-lanka.jpg",
+    "type": "origin",
+    "associatedId": "sri-lanka",
+    "associatedName": "Sri Lanka",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:20160127_Sri_Lanka_4060_crop_sRGB_(25674524341).jpg",
+    "creator": "Dan Lundberg",
+    "licenseName": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "dimensions": {
+      "width": 3104,
+      "height": 2328
+    },
+    "fileSizeBytes": 618884
+  },
+  {
+    "filename": "taiwan.jpg",
+    "localPath": "/images/origins/taiwan.jpg",
+    "type": "origin",
+    "associatedId": "taiwan",
+    "associatedName": "Taiwan",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Landscape_of_Yuchi.jpg",
+    "creator": "Dquai",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions": {
+      "width": 2816,
+      "height": 2112
+    },
+    "fileSizeBytes": 232281
+  },
+  {
+    "filename": "nepal.jpg",
+    "localPath": "/images/origins/nepal.jpg",
+    "type": "origin",
+    "associatedId": "nepal",
+    "associatedName": "Nepal",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Lush_Green_Tea_Gardens_are_what_makes_Ilam_district_popular._(By_Saroj_Pandey).jpg",
+    "creator": "Saroj Pandey",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions": {
+      "width": 2400,
+      "height": 1600
+    },
+    "fileSizeBytes": 547145
+  },
+  {
+    "filename": "kenya.jpg",
+    "localPath": "/images/origins/kenya.jpg",
+    "type": "origin",
+    "associatedId": "kenya",
+    "associatedName": "Kenya",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Teapickers-near-kericho.JPG",
+    "creator": "Ed Roberts",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "dimensions": {
+      "width": 1600,
+      "height": 1200
+    },
+    "fileSizeBytes": 408948
+  },
+  {
+    "filename": "south-africa.jpg",
+    "localPath": "/images/origins/south-africa.jpg",
+    "type": "origin",
+    "associatedId": "south-africa",
+    "associatedName": "South Africa",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Vineyards_in_the_Cederberg_-_South_Africa.JPG",
+    "creator": "Ltz Raptor",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions": {
+      "width": 3504,
+      "height": 2336
+    },
+    "fileSizeBytes": 444683
+  },
+  {
+    "filename": "uji-ceremonial-matcha.jpg",
+    "localPath": "/images/products/uji-ceremonial-matcha.jpg",
+    "type": "product",
+    "associatedId": "ocha-001",
+    "associatedName": "Uji Ceremonial Matcha",
+    "sourceProvider": "Openverse (flickr)",
+    "sourcePageUrl": "https://www.flickr.com/photos/45958245@N00/5026245674",
+    "creator": "rumpleteaser",
+    "licenseName": "BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "dimensions": {
+      "width": 1024,
+      "height": 768
+    },
+    "fileSizeBytes": 190578
+  },
+  {
+    "filename": "shizuoka-sencha-fukamushi.jpg",
+    "localPath": "/images/products/shizuoka-sencha-fukamushi.jpg",
+    "type": "product",
+    "associatedId": "ocha-002",
+    "associatedName": "Shizuoka Sencha Fukamushi",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Japanese_traditional_tea_by_yomi955_in_Kyoto.jpg",
+    "creator": "yomi955 from Tea room Kaboku at the Japanese green tea established shop Ippodo -Tea Co. in Nakagyo, Kyoto",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "dimensions": {
+      "width": 800,
+      "height": 600
+    },
+    "fileSizeBytes": 549098
+  },
+  {
+    "filename": "west-lake-dragon-well-longjing.jpg",
+    "localPath": "/images/products/west-lake-dragon-well-longjing.jpg",
+    "type": "product",
+    "associatedId": "ocha-003",
+    "associatedName": "West Lake Dragon Well (Longjing)",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg",
+    "creator": "Difference engine",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions": {
+      "width": 3000,
+      "height": 3000
+    },
+    "fileSizeBytes": 263589
+  },
+  {
+    "filename": "ilam-emerald-mountain-green.jpg",
+    "localPath": "/images/products/ilam-emerald-mountain-green.jpg",
+    "type": "product",
+    "associatedId": "ocha-004",
+    "associatedName": "Ilam Emerald Mountain Green",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Gyokuro-after-steeping.jpg",
+    "creator": "Washing Machine",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "dimensions": {
+      "width": 4032,
+      "height": 3024
+    },
+    "fileSizeBytes": 268195
+  },
+  {
+    "filename": "kangra-valley-spring-green.jpg",
+    "localPath": "/images/products/kangra-valley-spring-green.jpg",
+    "type": "product",
+    "associatedId": "ocha-005",
+    "associatedName": "Kangra Valley Spring Green",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Assamgreentea.jpg",
+    "creator": "Badagnani",
+    "licenseName": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "dimensions": {
+      "width": 2022,
+      "height": 1920
+    },
+    "fileSizeBytes": 362264
+  },
+  {
+    "filename": "darjeeling-margarets-hope-first-flush.jpg",
+    "localPath": "/images/products/darjeeling-margarets-hope-first-flush.jpg",
+    "type": "product",
+    "associatedId": "ocha-006",
+    "associatedName": "Darjeeling Margaret's Hope First Flush",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling-tea-first-flush-in-cup.jpg",
+    "creator": "David J. Fred",
+    "licenseName": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "dimensions": {
+      "width": 2650,
+      "height": 1800
+    },
+    "fileSizeBytes": 178246
+  },
+  {
+    "filename": "assam-halmari-golden-tippy.jpg",
+    "localPath": "/images/products/assam-halmari-golden-tippy.jpg",
+    "type": "product",
+    "associatedId": "ocha-007",
+    "associatedName": "Assam Halmari Golden Tippy",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:India_assam_bukhial.jpg",
+    "creator": "Martijn Alblas at nl.wikipedia",
+    "licenseName": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "dimensions": {
+      "width": 1444,
+      "height": 1225
+    },
+    "fileSizeBytes": 320451
+  },
+  {
+    "filename": "nuwara-eliya-high-grown-ceylon.jpg",
+    "localPath": "/images/products/nuwara-eliya-high-grown-ceylon.jpg",
+    "type": "product",
+    "associatedId": "ocha-008",
+    "associatedName": "Nuwara Eliya High-Grown Ceylon",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Glass_tea_cup.jpg",
+    "creator": "Zeynel Cebeci",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions": {
+      "width": 2250,
+      "height": 1532
+    },
+    "fileSizeBytes": 124819
+  },
+  {
+    "filename": "kericho-purple-tipped-kenyan-black.jpg",
+    "localPath": "/images/products/kericho-purple-tipped-kenyan-black.jpg",
+    "type": "product",
+    "associatedId": "ocha-009",
+    "associatedName": "Kericho Purple-Tipped Kenyan Black",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Nice_Cup_of_Tea.jpg",
+    "creator": "Vanderdecken",
+    "licenseName": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "dimensions": {
+      "width": 3072,
+      "height": 2304
+    },
+    "fileSizeBytes": 324545
+  },
+  {
+    "filename": "keemun-mao-feng.jpg",
+    "localPath": "/images/products/keemun-mao-feng.jpg",
+    "type": "product",
+    "associatedId": "ocha-010",
+    "associatedName": "Keemun Mao Feng",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:WhittardOfChelseaKeemun_low.jpg",
+    "creator": "No machine-readable author provided. Sjhan81 assumed (based on copyright claims).",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "dimensions": {
+      "width": 2048,
+      "height": 1536
+    },
+    "fileSizeBytes": 238940
+  },
+  {
+    "filename": "fuding-silver-needle.jpg",
+    "localPath": "/images/products/fuding-silver-needle.jpg",
+    "type": "product",
+    "associatedId": "ocha-011",
+    "associatedName": "Fuding Silver Needle (Bai Hao Yin Zhen)",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling_white_tea.jpg",
+    "creator": "yoppy",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "dimensions": {
+      "width": 2560,
+      "height": 1920
+    },
+    "fileSizeBytes": 297834
+  },
+  {
+    "filename": "bai-mu-dan-white-peony.jpg",
+    "localPath": "/images/products/bai-mu-dan-white-peony.jpg",
+    "type": "product",
+    "associatedId": "ocha-012",
+    "associatedName": "Bai Mu Dan White Peony",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:China_Fancy_White_Peony_Tea.jpg",
+    "creator": "Selena N. B. H. from Fayetteville, USA",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "dimensions": {
+      "width": 3072,
+      "height": 2304
+    },
+    "fileSizeBytes": 332097
+  },
+  {
+    "filename": "ilam-himalayan-silver-tips.jpg",
+    "localPath": "/images/products/ilam-himalayan-silver-tips.jpg",
+    "type": "product",
+    "associatedId": "ocha-013",
+    "associatedName": "Ilam Himalayan Silver Tips",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Frisch_aufgebr%C3%BChter_wei%C3%9Fer_Tee_Pai_Mu_Tan.jpg",
+    "creator": "soultea.de /André Helbig",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions": {
+      "width": 5616,
+      "height": 3744
+    },
+    "fileSizeBytes": 68698
+  },
+  {
+    "filename": "alishan-high-mountain-jin-xuan.jpg",
+    "localPath": "/images/products/alishan-high-mountain-jin-xuan.jpg",
+    "type": "product",
+    "associatedId": "ocha-014",
+    "associatedName": "Alishan High Mountain Jin Xuan",
+    "sourceProvider": "Openverse (flickr)",
+    "sourcePageUrl": "https://www.flickr.com/photos/23851271@N00/1444269150",
+    "creator": "Mr Wabu",
+    "licenseName": "BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "dimensions": {
+      "width": 1024,
+      "height": 770
+    },
+    "fileSizeBytes": 186922
+  },
+  {
+    "filename": "dong-ding-charcoal-roasted-oolong.jpg",
+    "localPath": "/images/products/dong-ding-charcoal-roasted-oolong.jpg",
+    "type": "product",
+    "associatedId": "ocha-015",
+    "associatedName": "Dong Ding Charcoal-Roasted Oolong",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Dung-ti-oolong-gross.jpg",
+    "creator": "soultea.de /André Helbig",
+    "licenseName": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "dimensions": {
+      "width": 1920,
+      "height": 1280
+    },
+    "fileSizeBytes": 231130
+  },
+  {
+    "filename": "wuyi-da-hong-pao-rock-oolong.jpg",
+    "localPath": "/images/products/wuyi-da-hong-pao-rock-oolong.jpg",
+    "type": "product",
+    "associatedId": "ocha-016",
+    "associatedName": "Wuyi Da Hong Pao Rock Oolong",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:DaHongPao_Tea.jpg",
+    "creator": "PanShiBo",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions": {
+      "width": 761,
+      "height": 1195
+    },
+    "fileSizeBytes": 224949
+  },
+  {
+    "filename": "anxi-tieguanyin-jade-oolong.jpg",
+    "localPath": "/images/products/anxi-tieguanyin-jade-oolong.jpg",
+    "type": "product",
+    "associatedId": "ocha-017",
+    "associatedName": "Anxi Tieguanyin Jade Oolong",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Maxim-3-TinKuanYinInfusion.JPG",
+    "creator": "Maximilian Wimmer",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "dimensions": {
+      "width": 1600,
+      "height": 1200
+    },
+    "fileSizeBytes": 166701
+  },
+  {
+    "filename": "cederberg-single-estate-red-rooibos.jpg",
+    "localPath": "/images/products/cederberg-single-estate-red-rooibos.jpg",
+    "type": "product",
+    "associatedId": "ocha-018",
+    "associatedName": "Cederberg Single-Estate Red Rooibos",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Rooibos_(Aspalathus_linearis).jpg",
+    "creator": "Winfried Bruenken ( Amrum )",
+    "licenseName": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "dimensions": {
+      "width": 2272,
+      "height": 1704
+    },
+    "fileSizeBytes": 355663
+  },
+  {
+    "filename": "kouga-mountain-honeybush-infusion.jpg",
+    "localPath": "/images/products/kouga-mountain-honeybush-infusion.jpg",
+    "type": "product",
+    "associatedId": "ocha-019",
+    "associatedName": "Kouga Mountain Honeybush Infusion",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Frisch_aufgebr%C3%BChter_Rooibos.jpg",
+    "creator": "soultea.de /André Helbig",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions": {
+      "width": 5616,
+      "height": 3744
+    },
+    "fileSizeBytes": 79557
+  },
+  {
+    "filename": "himalayan-tulsi-lemon-verbena.jpg",
+    "localPath": "/images/products/himalayan-tulsi-lemon-verbena.jpg",
+    "type": "product",
+    "associatedId": "ocha-020",
+    "associatedName": "Himalayan Tulsi & Lemon Verbena",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:A_close-up_of_a_flowering_spike_(inflorescence)_of_an_Ocimum_tenuiflorum_plant,_commonly_known_as_Tulsi,_with_delicate_purple_blossoms._02.jpg",
+    "creator": "AjayDas",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions": {
+      "width": 3024,
+      "height": 4032
+    },
+    "fileSizeBytes": 431342
+  },
+  {
+    "filename": "nilgiri-chamomile-lavender-blossom.jpg",
+    "localPath": "/images/products/nilgiri-chamomile-lavender-blossom.jpg",
+    "type": "product",
+    "associatedId": "ocha-021",
+    "associatedName": "Nilgiri Chamomile & Lavender Blossom",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%BCtenstand_Kamille_(Matricaria_recutita)_zwischen_Kleinheringen_und_R%C3%B6digen2.jpg",
+    "creator": "cmuelle8",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "dimensions": {
+      "width": 4000,
+      "height": 3000
+    },
+    "fileSizeBytes": 382289
+  },
+  {
+    "filename": "kyoto-roasted-sobacha-buckwheat.jpg",
+    "localPath": "/images/products/kyoto-roasted-sobacha-buckwheat.jpg",
+    "type": "product",
+    "associatedId": "ocha-022",
+    "associatedName": "Kyoto Roasted Sobacha Buckwheat",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Buckwheat_Tea.JPG",
+    "creator": "PanShiBo",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions": {
+      "width": 1600,
+      "height": 1200
+    },
+    "fileSizeBytes": 191703
+  },
+  {
+    "filename": "royal-malabar-cardamom-clove-chai.jpg",
+    "localPath": "/images/products/royal-malabar-cardamom-clove-chai.jpg",
+    "type": "product",
+    "associatedId": "ocha-023",
+    "associatedName": "Royal Malabar Cardamom & Clove Chai",
+    "sourceProvider": "Openverse (flickr)",
+    "sourcePageUrl": "https://www.flickr.com/photos/80867599@N00/243783166",
+    "creator": "Ben Cumming",
+    "licenseName": "BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "dimensions": {
+      "width": 1024,
+      "height": 680
+    },
+    "fileSizeBytes": 161462
+  },
+  {
+    "filename": "kashmiri-saffron-almond-kahwa.jpg",
+    "localPath": "/images/products/kashmiri-saffron-almond-kahwa.jpg",
+    "type": "product",
+    "associatedId": "ocha-024",
+    "associatedName": "Kashmiri Saffron & Almond Kahwa",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Kashmiri_Kahwa_2.jpg",
+    "creator": "Sayantan Sarkar",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "dimensions": {
+      "width": 6048,
+      "height": 4024
+    },
+    "fileSizeBytes": 235132
+  },
+  {
+    "filename": "cinnamon-ginger-ceylon-spiced-black.jpg",
+    "localPath": "/images/products/cinnamon-ginger-ceylon-spiced-black.jpg",
+    "type": "product",
+    "associatedId": "ocha-025",
+    "associatedName": "Cinnamon & Ginger Ceylon Spiced Black",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Ginger_tea.jpg",
+    "creator": "congerdesign",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "dimensions": {
+      "width": 3901,
+      "height": 3975
+    },
+    "fileSizeBytes": 340145
+  },
+  {
+    "filename": "mombasa-coastal-spiced-chai.jpg",
+    "localPath": "/images/products/mombasa-coastal-spiced-chai.jpg",
+    "type": "product",
+    "associatedId": "ocha-026",
+    "associatedName": "Mombasa Coastal Spiced Chai",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Chai_Latte_-_T_@_The_Dials_2024-02-26.jpg",
+    "creator": "Andy Li",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "dimensions": {
+      "width": 4032,
+      "height": 3024
+    },
+    "fileSizeBytes": 263949
+  },
+  {
+    "filename": "mengding-huangya-yellow-tea.jpg",
+    "localPath": "/images/products/mengding-huangya-yellow-tea.jpg",
+    "type": "product",
+    "associatedId": "ocha-027",
+    "associatedName": "Mengding Huangya Yellow Tea",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Gaiwan-yellow-tea-huang-ya.jpg",
+    "creator": "KirillK",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "dimensions": {
+      "width": 2304,
+      "height": 1728
+    },
+    "fileSizeBytes": 119708
+  },
+  {
+    "filename": "menghai-aged-ripe-puerh.jpg",
+    "localPath": "/images/products/menghai-aged-ripe-puerh.jpg",
+    "type": "product",
+    "associatedId": "ocha-028",
+    "associatedName": "Menghai Aged Ripe Pu-erh",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Pu-erh_tea_front.JPG",
+    "creator": "静葉",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "dimensions": {
+      "width": 3648,
+      "height": 2736
+    },
+    "fileSizeBytes": 199515
+  },
+  {
+    "filename": "cape-hibiscus-wild-berry-tisane.jpg",
+    "localPath": "/images/products/cape-hibiscus-wild-berry-tisane.jpg",
+    "type": "product",
+    "associatedId": "ocha-029",
+    "associatedName": "Cape Hibiscus & Wild Berry Tisane",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Te_med_hyben_og_hibiscus.jpg",
+    "creator": "cyclonebill",
+    "licenseName": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "dimensions": {
+      "width": 3872,
+      "height": 2592
+    },
+    "fileSizeBytes": 93357
+  },
+  {
+    "filename": "tropical-mango-passionfruit-infusion.jpg",
+    "localPath": "/images/products/tropical-mango-passionfruit-infusion.jpg",
+    "type": "product",
+    "associatedId": "ocha-030",
+    "associatedName": "Tropical Mango & Passionfruit Infusion",
+    "sourceProvider": "Wikimedia Commons",
+    "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Passion_fruit_lime_lemon_tea.jpg",
+    "creator": "Fumikas Sagisavas",
+    "licenseName": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "dimensions": {
+      "width": 3000,
+      "height": 3000
+    },
+    "fileSizeBytes": 494101
+  }
+]

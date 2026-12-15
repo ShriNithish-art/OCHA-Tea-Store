@@ -1,0 +1,872 @@
+[
+  {
+    "id": "ocha-001",
+    "slug": "uji-ceremonial-matcha",
+    "name": "Uji Ceremonial Matcha",
+    "categoryId": "green-tea",
+    "originCountry": "Japan",
+    "originRegion": "Uji, Kyoto Prefecture",
+    "ingredients": [
+      "Stone-ground shade-grown Camellia sinensis green tea (tencha)"
+    ],
+    "format": "Powder",
+    "caffeineLevel": "High",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 2450, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 5650, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 10600, "currency": "INR" }
+    ],
+    "description": "First-harvest tencha leaves from Uji are shaded for three weeks before stone-milling into a luminous emerald green tea powder with creamy umami and zero harshness.",
+    "brewingTips": {
+      "temperature": "75°C",
+      "steepingTime": "Whisk briskly for 20–30 seconds",
+      "quantity": "2 g (1 chashaku scoop) per 70 ml water"
+    },
+    "tags": ["ceremonial", "umami", "shade-grown", "single-origin"],
+    "stock": 22,
+    "featured": true,
+    "image": "/images/products/uji-ceremonial-matcha.jpg"
+  },
+  {
+    "id": "ocha-002",
+    "slug": "shizuoka-sencha-fukamushi",
+    "name": "Shizuoka Sencha Fukamushi",
+    "categoryId": "green-tea",
+    "originCountry": "Japan",
+    "originRegion": "Shizuoka Prefecture",
+    "ingredients": [
+      "Deep-steamed Camellia sinensis green tea leaves"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 980, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 2250, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 4200, "currency": "INR" }
+    ],
+    "description": "Deep-steamed Japanese green tea yielding a rich jade liquor with sweet steamed-spinach richness, coastal minerality, and a velvety finish.",
+    "brewingTips": {
+      "temperature": "75°C",
+      "steepingTime": "45–60 seconds",
+      "quantity": "3 g per 150 ml water"
+    },
+    "tags": ["fukamushi", "steamed", "savory", "japanese"],
+    "stock": 34,
+    "featured": false,
+    "image": "/images/products/shizuoka-sencha-fukamushi.jpg"
+  },
+  {
+    "id": "ocha-003",
+    "slug": "west-lake-dragon-well-longjing",
+    "name": "West Lake Dragon Well (Longjing)",
+    "categoryId": "green-tea",
+    "originCountry": "China",
+    "originRegion": "Hangzhou, Zhejiang",
+    "ingredients": [
+      "Pan-fired Camellia sinensis spring green tea buds and leaves"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1350, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 3100, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 5850, "currency": "INR" }
+    ],
+    "description": "Classic flat-pressed Chinese green tea pan-fired by hand in iron woks, prized for toasted chestnut aroma, crisp sweetness, and pale golden clarity.",
+    "brewingTips": {
+      "temperature": "80°C",
+      "steepingTime": "2 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["pan-fired", "nutty", "spring-harvest", "heritage"],
+    "stock": 28,
+    "featured": true,
+    "image": "/images/products/west-lake-dragon-well-longjing.jpg"
+  },
+  {
+    "id": "ocha-004",
+    "slug": "ilam-emerald-mountain-green",
+    "name": "Ilam Emerald Mountain Green",
+    "categoryId": "green-tea",
+    "originCountry": "Nepal",
+    "originRegion": "Ilam District",
+    "ingredients": [
+      "Whole-leaf Camellia sinensis Himalayan green tea"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Low",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 760, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1740, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 3250, "currency": "INR" }
+    ],
+    "description": "High-altitude Nepali green tea gently rolled to preserve crisp snap-pea freshness, delicate meadow blossom notes, and a clean honeyed aftertaste.",
+    "brewingTips": {
+      "temperature": "80°C",
+      "steepingTime": "2–2.5 minutes",
+      "quantity": "2 g per 200 ml water"
+    },
+    "tags": ["himalayan", "floral", "light-bodied", "daily-sip"],
+    "stock": 41,
+    "featured": false,
+    "image": "/images/products/ilam-emerald-mountain-green.jpg"
+  },
+  {
+    "id": "ocha-005",
+    "slug": "kangra-valley-spring-green",
+    "name": "Kangra Valley Spring Green",
+    "categoryId": "green-tea",
+    "originCountry": "India",
+    "originRegion": "Kangra, Himachal Pradesh",
+    "ingredients": [
+      "Orthodox Camellia sinensis green tea leaves"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 690, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1590, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 2980, "currency": "INR" }
+    ],
+    "description": "Cultivated along the snow-fed Dhauladhar slopes of Himachal Pradesh, this orthodox Indian green tea balances sweet grassiness with brisk citrus zest.",
+    "brewingTips": {
+      "temperature": "80°C",
+      "steepingTime": "2 minutes",
+      "quantity": "2 g per 200 ml water"
+    },
+    "tags": ["kangra", "citrus", "orthodox", "indian-tea"],
+    "stock": 37,
+    "featured": false,
+    "image": "/images/products/kangra-valley-spring-green.jpg"
+  },
+  {
+    "id": "ocha-006",
+    "slug": "darjeeling-margarets-hope-first-flush",
+    "name": "Darjeeling Margaret's Hope First Flush",
+    "categoryId": "black-tea",
+    "originCountry": "India",
+    "originRegion": "Darjeeling, West Bengal",
+    "ingredients": [
+      "First-flush Camellia sinensis black tea leaves and silver tips"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1450, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 3350, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 6300, "currency": "INR" }
+    ],
+    "description": "Early spring single-estate Darjeeling black tea renowned for sparkling amber liquor, white-peach aromatics, and signature floral muscatel nuance.",
+    "brewingTips": {
+      "temperature": "90°C",
+      "steepingTime": "3 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["first-flush", "muscatel", "single-estate", "floral"],
+    "stock": 19,
+    "featured": true,
+    "image": "/images/products/darjeeling-margarets-hope-first-flush.jpg"
+  },
+  {
+    "id": "ocha-007",
+    "slug": "assam-halmari-golden-tippy",
+    "name": "Assam Halmari Golden Tippy",
+    "categoryId": "black-tea",
+    "originCountry": "India",
+    "originRegion": "Upper Assam",
+    "ingredients": [
+      "Second-flush Camellia sinensis var. assamica orthodox black tea"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "High",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 840, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1950, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 3650, "currency": "INR" }
+    ],
+    "description": "Abundant golden buds mark this full-bodied Upper Assam black tea, pouring a deep mahogany cup brimming with toasted malt, honey, and dark cacao.",
+    "brewingTips": {
+      "temperature": "96°C",
+      "steepingTime": "3.5–4 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["malty", "bold", "breakfast-tea", "tippy"],
+    "stock": 52,
+    "featured": true,
+    "image": "/images/products/assam-halmari-golden-tippy.jpg"
+  },
+  {
+    "id": "ocha-008",
+    "slug": "nuwara-eliya-high-grown-ceylon",
+    "name": "Nuwara Eliya High-Grown Ceylon",
+    "categoryId": "black-tea",
+    "originCountry": "Sri Lanka",
+    "originRegion": "Nuwara Eliya",
+    "ingredients": [
+      "High-elevation Camellia sinensis Orange Pekoe black tea"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "High",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 780, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1790, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 3350, "currency": "INR" }
+    ],
+    "description": "Grown above 1,800 meters in Sri Lanka's coolest tea district, delivering a bright copper cup with brisk bergamot-like lift and crisp eucalyptus freshness.",
+    "brewingTips": {
+      "temperature": "95°C",
+      "steepingTime": "3 minutes",
+      "quantity": "2 g per 200 ml water"
+    },
+    "tags": ["ceylon", "brisk", "iced-tea-friendly", "high-grown"],
+    "stock": 44,
+    "featured": false,
+    "image": "/images/products/nuwara-eliya-high-grown-ceylon.jpg"
+  },
+  {
+    "id": "ocha-009",
+    "slug": "kericho-purple-tipped-kenyan-black",
+    "name": "Kericho Purple-Tipped Kenyan Black",
+    "categoryId": "black-tea",
+    "originCountry": "Kenya",
+    "originRegion": "Kericho Highlands",
+    "ingredients": [
+      "Orthodox Camellia sinensis Kenyan black tea leaves"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "High",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 820, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1890, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 3550, "currency": "INR" }
+    ],
+    "description": "Equatorial highland Kenyan orthodox black tea offering vibrant ruby brightness, ripe stone-fruit undertones, and lingering spiced wood warmth.",
+    "brewingTips": {
+      "temperature": "95°C",
+      "steepingTime": "3.5 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["kenyan", "vibrant", "robust", "highland"],
+    "stock": 31,
+    "featured": false,
+    "image": "/images/products/kericho-purple-tipped-kenyan-black.jpg"
+  },
+  {
+    "id": "ocha-010",
+    "slug": "keemun-mao-feng",
+    "name": "Keemun Mao Feng",
+    "categoryId": "black-tea",
+    "originCountry": "China",
+    "originRegion": "Qimen, Anhui",
+    "ingredients": [
+      "Whole-leaf Camellia sinensis Qimen black tea"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1120, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 2580, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 4850, "currency": "INR" }
+    ],
+    "description": "Velvety Chinese black tea celebrated for aromatic notes of wild orchid, sun-dried plum, subtle pine smoke, and unsweetened cocoa.",
+    "brewingTips": {
+      "temperature": "92°C",
+      "steepingTime": "3 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["orchid", "cocoa", "smooth", "chinese-black"],
+    "stock": 26,
+    "featured": false,
+    "image": "/images/products/keemun-mao-feng.jpg"
+  },
+  {
+    "id": "ocha-011",
+    "slug": "fuding-silver-needle",
+    "name": "Fuding Silver Needle (Bai Hao Yin Zhen)",
+    "categoryId": "white-tea",
+    "originCountry": "China",
+    "originRegion": "Fuding, Fujian",
+    "ingredients": [
+      "Sun-withered Camellia sinensis downy spring tea buds"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Low",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1680, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 3890, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 7350, "currency": "INR" }
+    ],
+    "description": "Plump silver-downy buds harvested exclusively in early spring, producing a pale champagne infusion with delicate wildflower honey and sweet melon warmth.",
+    "brewingTips": {
+      "temperature": "80°C",
+      "steepingTime": "3–4 minutes",
+      "quantity": "3 g per 200 ml water"
+    },
+    "tags": ["silver-needle", "delicate", "honeyed", "rare-harvest"],
+    "stock": 18,
+    "featured": true,
+    "image": "/images/products/fuding-silver-needle.jpg"
+  },
+  {
+    "id": "ocha-012",
+    "slug": "bai-mu-dan-white-peony",
+    "name": "Bai Mu Dan White Peony",
+    "categoryId": "white-tea",
+    "originCountry": "China",
+    "originRegion": "Zhenghe, Fujian",
+    "ingredients": [
+      "Camellia sinensis white tea buds and two young leaves"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Low",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1080, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 2490, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 4680, "currency": "INR" }
+    ],
+    "description": "Bud-and-leaf white tea offering fuller body than Silver Needle, balancing warm hay, poached pear, and gentle white peony aromatics.",
+    "brewingTips": {
+      "temperature": "82°C",
+      "steepingTime": "3 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["white-peony", "pear", "silky", "gongfu"],
+    "stock": 29,
+    "featured": false,
+    "image": "/images/products/bai-mu-dan-white-peony.jpg"
+  },
+  {
+    "id": "ocha-013",
+    "slug": "ilam-himalayan-silver-tips",
+    "name": "Ilam Himalayan Silver Tips",
+    "categoryId": "white-tea",
+    "originCountry": "Nepal",
+    "originRegion": "Ilam & Dhankuta",
+    "ingredients": [
+      "Hand-plucked Camellia sinensis Himalayan white tea buds"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Low",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1390, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 3190, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 5990, "currency": "INR" }
+    ],
+    "description": "Artisanal Nepali white tea gathered on cool Himalayan mornings, infusing with notes of apricot nectar, mountain thyme, and sweet cream.",
+    "brewingTips": {
+      "temperature": "80°C",
+      "steepingTime": "3.5 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["himalayan", "stone-fruit", "hand-plucked", "subtle"],
+    "stock": 21,
+    "featured": false,
+    "image": "/images/products/ilam-himalayan-silver-tips.jpg"
+  },
+  {
+    "id": "ocha-014",
+    "slug": "alishan-high-mountain-jin-xuan",
+    "name": "Alishan High Mountain Jin Xuan",
+    "categoryId": "oolong-tea",
+    "originCountry": "Taiwan",
+    "originRegion": "Alishan, Chiayi County",
+    "ingredients": [
+      "Lightly oxidized Camellia sinensis Jin Xuan oolong leaves"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1480, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 3420, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 6450, "currency": "INR" }
+    ],
+    "description": "Cultivated amidst Alishan's cloud forests, these tightly rolled Taiwanese oolong leaves unfurl into a naturally creamy cup laced with gardenia and sweet butter.",
+    "brewingTips": {
+      "temperature": "90°C",
+      "steepingTime": "2.5–3 minutes (re-steep up to 5 times)",
+      "quantity": "3 g per 200 ml water"
+    },
+    "tags": ["milk-oolong", "creamy", "high-mountain", "floral"],
+    "stock": 25,
+    "featured": true,
+    "image": "/images/products/alishan-high-mountain-jin-xuan.jpg"
+  },
+  {
+    "id": "ocha-015",
+    "slug": "dong-ding-charcoal-roasted-oolong",
+    "name": "Dong Ding Charcoal-Roasted Oolong",
+    "categoryId": "oolong-tea",
+    "originCountry": "Taiwan",
+    "originRegion": "Nantou County",
+    "ingredients": [
+      "Medium-oxidized, charcoal-roasted Camellia sinensis oolong"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1560, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 3590, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 6780, "currency": "INR" }
+    ],
+    "description": "Traditional Taiwanese Dong Ding slowly baked over longan charcoal, layering roasted hazelnut, caramelized sugar, and lingering stone-fruit warmth.",
+    "brewingTips": {
+      "temperature": "95°C",
+      "steepingTime": "2.5 minutes",
+      "quantity": "3 g per 200 ml water"
+    },
+    "tags": ["roasted", "caramel", "nutty", "taiwanese"],
+    "stock": 20,
+    "featured": false,
+    "image": "/images/products/dong-ding-charcoal-roasted-oolong.jpg"
+  },
+  {
+    "id": "ocha-016",
+    "slug": "wuyi-da-hong-pao-rock-oolong",
+    "name": "Wuyi Da Hong Pao Rock Oolong",
+    "categoryId": "oolong-tea",
+    "originCountry": "China",
+    "originRegion": "Wuyishan, Fujian",
+    "ingredients": [
+      "Heavily roasted Camellia sinensis Wuyi cliff oolong"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1720, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 3960, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 7490, "currency": "INR" }
+    ],
+    "description": "Grown among Wuyi's weathered mineral cliffs, this celebrated rock oolong offers toasted spice, dark cacao, and unmistakable 'yan yun' mineral depth.",
+    "brewingTips": {
+      "temperature": "95°C",
+      "steepingTime": "2 minutes",
+      "quantity": "3.5 g per 200 ml water"
+    },
+    "tags": ["rock-oolong", "mineral", "roasted", "gongfu"],
+    "stock": 17,
+    "featured": true,
+    "image": "/images/products/wuyi-da-hong-pao-rock-oolong.jpg"
+  },
+  {
+    "id": "ocha-017",
+    "slug": "anxi-tieguanyin-jade-oolong",
+    "name": "Anxi Tieguanyin Jade Oolong",
+    "categoryId": "oolong-tea",
+    "originCountry": "China",
+    "originRegion": "Anxi, Fujian",
+    "ingredients": [
+      "Lightly oxidized Camellia sinensis Iron Goddess oolong"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1180, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 2720, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 5120, "currency": "INR" }
+    ],
+    "description": "Bright green rolled Anxi oolong bursting with spring magnolia fragrance, nectarine sweetness, and a crisp, refreshing finish across multiple infusions.",
+    "brewingTips": {
+      "temperature": "90°C",
+      "steepingTime": "2 minutes",
+      "quantity": "3 g per 200 ml water"
+    },
+    "tags": ["tieguanyin", "orchid", "spring-floral", "multiple-steeps"],
+    "stock": 33,
+    "featured": false,
+    "image": "/images/products/anxi-tieguanyin-jade-oolong.jpg"
+  },
+  {
+    "id": "ocha-018",
+    "slug": "cederberg-single-estate-red-rooibos",
+    "name": "Cederberg Single-Estate Red Rooibos",
+    "categoryId": "herbal-infusions",
+    "originCountry": "South Africa",
+    "originRegion": "Cederberg Mountains",
+    "ingredients": [
+      "Fermented Aspalathus linearis (red bush) needles"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Caffeine-Free",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 650, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1490, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 2790, "currency": "INR" }
+    ],
+    "description": "An indigenous South African botanical tisane—not Camellia sinensis—naturally free of caffeine and tannins, with smooth vanilla, cedarwood, and sun-ripened red berry notes.",
+    "brewingTips": {
+      "temperature": "98°C",
+      "steepingTime": "5 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["caffeine-free", "tisane", "rooibos", "evening-ritual"],
+    "stock": 48,
+    "featured": true,
+    "image": "/images/products/cederberg-single-estate-red-rooibos.jpg"
+  },
+  {
+    "id": "ocha-019",
+    "slug": "kouga-mountain-honeybush-infusion",
+    "name": "Kouga Mountain Honeybush Infusion",
+    "categoryId": "herbal-infusions",
+    "originCountry": "South Africa",
+    "originRegion": "Eastern Cape",
+    "ingredients": [
+      "Fermented Cyclopia intermedia (honeybush) leaves and stems"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Caffeine-Free",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 680, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1560, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 2920, "currency": "INR" }
+    ],
+    "description": "Wild-growing Cyclopia fynbos herb from the Eastern Cape, steeped into a caffeine-free amber tisane reminiscent of warm wildflower honey and dried apricot.",
+    "brewingTips": {
+      "temperature": "98°C",
+      "steepingTime": "5–6 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["caffeine-free", "honeyed", "south-african", "tisane"],
+    "stock": 35,
+    "featured": false,
+    "image": "/images/products/kouga-mountain-honeybush-infusion.jpg"
+  },
+  {
+    "id": "ocha-020",
+    "slug": "himalayan-tulsi-lemon-verbena",
+    "name": "Himalayan Tulsi & Lemon Verbena",
+    "categoryId": "herbal-infusions",
+    "originCountry": "India",
+    "originRegion": "Uttarakhand Foothills",
+    "ingredients": [
+      "Rama tulsi leaves",
+      "Krishna tulsi leaves",
+      "Lemon verbena",
+      "Lemongrass"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Caffeine-Free",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 560, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1290, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 2390, "currency": "INR" }
+    ],
+    "description": "A restorative caffeine-free herbal blend combining peppery sacred holy basil with bright, lemony verbena and crisp lemongrass.",
+    "brewingTips": {
+      "temperature": "96°C",
+      "steepingTime": "4–5 minutes",
+      "quantity": "2 g per 200 ml water"
+    },
+    "tags": ["caffeine-free", "tulsi", "citrus-herb", "soothing"],
+    "stock": 56,
+    "featured": false,
+    "image": "/images/products/himalayan-tulsi-lemon-verbena.jpg"
+  },
+  {
+    "id": "ocha-021",
+    "slug": "nilgiri-chamomile-lavender-blossom",
+    "name": "Nilgiri Chamomile & Lavender Blossom",
+    "categoryId": "herbal-infusions",
+    "originCountry": "India",
+    "originRegion": "Nilgiris, Tamil Nadu",
+    "ingredients": [
+      "Whole Egyptian-style chamomile blossoms",
+      "Culinary lavender buds",
+      "Linden leaf"
+    ],
+    "format": "Pyramid Tea Bags",
+    "caffeineLevel": "Caffeine-Free",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 720, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1650, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 3080, "currency": "INR" }
+    ],
+    "description": "Whole golden chamomile flowers balanced with fragrant lavender in convenient pyramid bags for a serene, caffeine-free bedtime infusion.",
+    "brewingTips": {
+      "temperature": "95°C",
+      "steepingTime": "5 minutes",
+      "quantity": "1 pyramid bag (2.5 g) per 200 ml water"
+    },
+    "tags": ["caffeine-free", "bedtime", "floral", "tea-bags"],
+    "stock": 42,
+    "featured": false,
+    "image": "/images/products/nilgiri-chamomile-lavender-blossom.jpg"
+  },
+  {
+    "id": "ocha-022",
+    "slug": "kyoto-roasted-sobacha-buckwheat",
+    "name": "Kyoto Roasted Sobacha Buckwheat",
+    "categoryId": "herbal-infusions",
+    "originCountry": "Japan",
+    "originRegion": "Kyoto Prefecture",
+    "ingredients": [
+      "Roasted tartary buckwheat kernels (Fagopyrum tataricum)"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Caffeine-Free",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 740, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1690, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 3180, "currency": "INR" }
+    ],
+    "description": "Toasted tartary buckwheat kernels—a traditional Japanese caffeine-free grain infusion—delivering comforting shortbread aroma and nutty warmth.",
+    "brewingTips": {
+      "temperature": "95°C",
+      "steepingTime": "3–4 minutes",
+      "quantity": "4 g per 200 ml water"
+    },
+    "tags": ["caffeine-free", "toasted", "nutty", "grain-infusion"],
+    "stock": 30,
+    "featured": false,
+    "image": "/images/products/kyoto-roasted-sobacha-buckwheat.jpg"
+  },
+  {
+    "id": "ocha-023",
+    "slug": "royal-malabar-cardamom-clove-chai",
+    "name": "Royal Malabar Cardamom & Clove Chai",
+    "categoryId": "masala-spiced-tea",
+    "originCountry": "India",
+    "originRegion": "Assam & Malabar Coast",
+    "ingredients": [
+      "Assam Camellia sinensis black tea",
+      "Green cardamom pods",
+      "Dried ginger root",
+      "Cassia cinnamon",
+      "Whole cloves",
+      "Black peppercorns"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "High",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 590, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1360, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 2540, "currency": "INR" }
+    ],
+    "description": "Robust Assam black tea blended with whole Malabar spices for an authentic, deeply aromatic chai equally satisfying simmered with milk or steeped black.",
+    "brewingTips": {
+      "temperature": "98°C",
+      "steepingTime": "4–5 minutes",
+      "quantity": "3 g per 200 ml water or milk-water blend"
+    },
+    "tags": ["masala-chai", "cardamom", "spiced", "milk-friendly"],
+    "stock": 64,
+    "featured": true,
+    "image": "/images/products/royal-malabar-cardamom-clove-chai.jpg"
+  },
+  {
+    "id": "ocha-024",
+    "slug": "kashmiri-saffron-almond-kahwa",
+    "name": "Kashmiri Saffron & Almond Kahwa",
+    "categoryId": "masala-spiced-tea",
+    "originCountry": "India",
+    "originRegion": "Kashmir Valley",
+    "ingredients": [
+      "Camellia sinensis green tea",
+      "Pampore saffron threads",
+      "Green cardamom",
+      "Cinnamon bark",
+      "Dried rose petals",
+      "Slivered almonds"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 950, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 2190, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 4120, "currency": "INR" }
+    ],
+    "description": "Fragrant Kashmiri green tea infused with genuine saffron threads, crushed cardamom, cinnamon, and rose petals for a luminous, celebratory spiced cup.",
+    "brewingTips": {
+      "temperature": "85°C",
+      "steepingTime": "2.5–3 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["kahwa", "saffron", "kashmiri", "festive"],
+    "stock": 36,
+    "featured": false,
+    "image": "/images/products/kashmiri-saffron-almond-kahwa.jpg"
+  },
+  {
+    "id": "ocha-025",
+    "slug": "cinnamon-ginger-ceylon-spiced-black",
+    "name": "Cinnamon & Ginger Ceylon Spiced Black",
+    "categoryId": "masala-spiced-tea",
+    "originCountry": "Sri Lanka",
+    "originRegion": "Kandy & Matale",
+    "ingredients": [
+      "Ceylon Camellia sinensis black tea",
+      "True Ceylon cinnamon bark",
+      "Sun-dried ginger pieces",
+      "Nutmeg"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "High",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 680, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1570, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 2950, "currency": "INR" }
+    ],
+    "description": "Bright mid-grown Ceylon black tea lifted with sweet, delicate true Ceylon cinnamon and zesty ginger warmth without overpowering bitterness.",
+    "brewingTips": {
+      "temperature": "95°C",
+      "steepingTime": "3.5 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["ceylon-cinnamon", "ginger", "warming", "spiced-black"],
+    "stock": 40,
+    "featured": false,
+    "image": "/images/products/cinnamon-ginger-ceylon-spiced-black.jpg"
+  },
+  {
+    "id": "ocha-026",
+    "slug": "mombasa-coastal-spiced-chai",
+    "name": "Mombasa Coastal Spiced Chai",
+    "categoryId": "masala-spiced-tea",
+    "originCountry": "Kenya",
+    "originRegion": "Rift Valley & Mombasa",
+    "ingredients": [
+      "Kenyan Camellia sinensis black tea",
+      "Crushed ginger",
+      "Cardamom",
+      "Star anise",
+      "Lemongrass"
+    ],
+    "format": "Tea Bags",
+    "caffeineLevel": "High",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 640, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1480, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 2760, "currency": "INR" }
+    ],
+    "description": "Inspired by Swahili coastal tea stalls, pairing brisk Kenyan highland black tea with aromatic cardamom, ginger, and a bright hint of lemongrass.",
+    "brewingTips": {
+      "temperature": "96°C",
+      "steepingTime": "4 minutes",
+      "quantity": "1 tea bag (2.5 g) per 200 ml water"
+    },
+    "tags": ["kenyan-chai", "lemongrass", "spiced", "convenient"],
+    "stock": 47,
+    "featured": false,
+    "image": "/images/products/mombasa-coastal-spiced-chai.jpg"
+  },
+  {
+    "id": "ocha-027",
+    "slug": "mengding-huangya-yellow-tea",
+    "name": "Mengding Huangya Yellow Tea",
+    "categoryId": "yellow-dark-tea",
+    "originCountry": "China",
+    "originRegion": "Mengshan, Sichuan",
+    "ingredients": [
+      "Gently sealed (men huan) Camellia sinensis yellow tea buds"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Low",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1890, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 4380, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 8250, "currency": "INR" }
+    ],
+    "description": "One of China's rarest imperial tea styles, undergoing gentle warm-wrapping after pan-firing to mellow vegetal edges into sweet corn, chestnut, and orchid silk.",
+    "brewingTips": {
+      "temperature": "82°C",
+      "steepingTime": "2.5 minutes",
+      "quantity": "2.5 g per 200 ml water"
+    },
+    "tags": ["yellow-tea", "rare", "mellow", "sichuan"],
+    "stock": 14,
+    "featured": true,
+    "image": "/images/products/mengding-huangya-yellow-tea.jpg"
+  },
+  {
+    "id": "ocha-028",
+    "slug": "menghai-aged-ripe-puerh",
+    "name": "Menghai Aged Ripe Pu-erh",
+    "categoryId": "yellow-dark-tea",
+    "originCountry": "China",
+    "originRegion": "Xishuangbanna, Yunnan",
+    "ingredients": [
+      "Post-fermented aged Camellia sinensis Yunnan dark tea"
+    ],
+    "format": "Pressed Cake",
+    "caffeineLevel": "Medium",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 1420, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 3280, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 6150, "currency": "INR" }
+    ],
+    "description": "Deeply fermented Yunnan dark tea pressed into manageable cake portions, pouring a rich espresso-dark broth with forest-floor earthiness, jujube sweetness, and zero bitterness.",
+    "brewingTips": {
+      "temperature": "98°C",
+      "steepingTime": "Rinse 5 seconds, then steep 30–45 seconds per infusion",
+      "quantity": "4 g per 150 ml water"
+    },
+    "tags": ["pu-erh", "aged", "earthy", "digestif"],
+    "stock": 23,
+    "featured": false,
+    "image": "/images/products/menghai-aged-ripe-puerh.jpg"
+  },
+  {
+    "id": "ocha-029",
+    "slug": "cape-hibiscus-wild-berry-tisane",
+    "name": "Cape Hibiscus & Wild Berry Tisane",
+    "categoryId": "fruit-blends",
+    "originCountry": "South Africa",
+    "originRegion": "Western Cape",
+    "ingredients": [
+      "Hibiscus sabdariffa petals",
+      "Rosehip shells",
+      "Dried elderberries",
+      "Blackcurrant",
+      "Orange peel"
+    ],
+    "format": "Loose Leaf",
+    "caffeineLevel": "Caffeine-Free",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 620, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1430, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 2680, "currency": "INR" }
+    ],
+    "description": "A jewel-ruby caffeine-free fruit and flower infusion—containing no tea leaves—balancing tart crimson hibiscus with juicy elderberry and sweet citrus peel.",
+    "brewingTips": {
+      "temperature": "96°C",
+      "steepingTime": "5 minutes (delicious iced)",
+      "quantity": "3 g per 200 ml water"
+    },
+    "tags": ["caffeine-free", "fruit-tisane", "iced-tea", "tart-berry"],
+    "stock": 45,
+    "featured": false,
+    "image": "/images/products/cape-hibiscus-wild-berry-tisane.jpg"
+  },
+  {
+    "id": "ocha-030",
+    "slug": "tropical-mango-passionfruit-infusion",
+    "name": "Tropical Mango & Passionfruit Infusion",
+    "categoryId": "fruit-blends",
+    "originCountry": "Sri Lanka",
+    "originRegion": "Sabaragamuwa",
+    "ingredients": [
+      "Sun-dried mango pieces",
+      "Apple pomace",
+      "White hibiscus",
+      "Passionfruit essence",
+      "Marigold petals"
+    ],
+    "format": "Pyramid Tea Bags",
+    "caffeineLevel": "Caffeine-Free",
+    "weightVariants": [
+      { "weight": "100g", "grams": 100, "price": 640, "currency": "INR" },
+      { "weight": "250g", "grams": 250, "price": 1470, "currency": "INR" },
+      { "weight": "500g", "grams": 500, "price": 2750, "currency": "INR" }
+    ],
+    "description": "A bright, tropical caffeine-free fruit blend—crafted entirely from dried orchard fruits and blossoms without Camellia sinensis—for lush mango and tangy passionfruit refreshment.",
+    "brewingTips": {
+      "temperature": "95°C",
+      "steepingTime": "4–5 minutes",
+      "quantity": "1 pyramid bag (2.5 g) per 200 ml water"
+    },
+    "tags": ["caffeine-free", "tropical", "iced-tea", "tea-bags"],
+    "stock": 39,
+    "featured": false,
+    "image": "/images/products/tropical-mango-passionfruit-infusion.jpg"
+  }
+]
